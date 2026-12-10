@@ -1,0 +1,3 @@
+zero-shot: bin 77.5%, material 58.8% (n=240); answered without asking 57.9%, and those were in the right bin 84.2% | per class material: cardboard 65%, glass 55%, metal 68%, paper 53%, plastic 70%, trash 43%
+1 correction(s) per item type: bin 82.5%, material 69.6% (n=240); answered without asking 80.4%, and those were in the right bin 86.0% | per class material: cardboard 70%, glass 60%, metal 75%, paper 73%, plastic 73%, trash 68%
+3 correction(s) per item type: bin 82.9%, material 71.7% (n=240); answered without asking 90.4%, and those were in the right bin 84.8% | per class material: cardboard 75%, glass 65%, metal 73%, paper 68%, plastic 73%, trash 78%

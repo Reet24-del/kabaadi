@@ -1,0 +1,62 @@
+{
+ "voice": "en-IN-NeerjaNeural",
+ "rate": "+8%",
+ "slides": [
+  {
+   "html": "/workspace/hackathons/arbiter-kabaad/video-work/title.html",
+   "vo": "India's rules say every home must separate wet, dry and hazardous waste. Most homes still hand over one mixed bag, so it all goes to landfill. People don't know which bin things go in, and they have no reason to bother. Kabaadi fixes both."
+  },
+  {
+   "image": "/workspace/hackathons/arbiter-kabaad/screenshots/01-home.png",
+   "vo": "Point your phone at any piece of waste, or try a sample. The AI, a CLIP image model, runs on the phone itself, so photos never leave it."
+  },
+  {
+   "image": "/workspace/hackathons/arbiter-kabaad/screenshots/02-plastic-box.png",
+   "vo": "A plastic food box: dry recyclable, blue bin. Kabaadi says how to prepare it, what the kabadiwala pays per kilo, and one way to make less of it."
+  },
+  {
+   "image": "/workspace/hackathons/arbiter-kabaad/screenshots/03a-banana-unsure.png",
+   "vo": "When it isn't sure, it doesn't guess. It shows its top three and asks."
+  },
+  {
+   "image": "/workspace/hackathons/arbiter-kabaad/screenshots/03c-banana-after-learning.png",
+   "vo": "I tap food scraps. Kabaadi stores that photo's embedding, never the photo, and the next time the same peel shows up, it's recognised straight away. One correction per item type lifts its accuracy by about eleven points."
+  },
+  {
+   "image": "/workspace/hackathons/arbiter-kabaad/screenshots/05-wrapper.png",
+   "vo": "A chips packet is multilayer plastic. It goes in dry waste, but it isn't recycled, so Kabaadi marks it as reject and suggests buying in bigger packs."
+  },
+  {
+   "image": "/workspace/hackathons/arbiter-kabaad/screenshots/06-batteries.png",
+   "vo": "Batteries are hazardous: they start fires in garbage trucks. Tape the terminals and take them to a take-back point."
+  },
+  {
+   "image": "/workspace/hackathons/arbiter-kabaad/screenshots/07-cans.png",
+   "vo": "Twelve aluminium cans. Aluminium pays about ninety rupees a kilo, the best of any household scrap."
+  },
+  {
+   "image": "/workspace/hackathons/arbiter-kabaad/screenshots/09-sell-bag.png",
+   "vo": "Everything sellable goes into the sell bag, grouped the way a kabadiwala weighs it, with estimated kilos and rupees, and a pickup list to copy or share."
+  },
+  {
+   "image": "/workspace/hackathons/arbiter-kabaad/screenshots/10-impact.png",
+   "vo": "After selling, I enter what I actually got. The impact page shows kilos kept out of landfill, rupees earned, hazardous items handled safely, and my biggest landfill items with a tip to cut each one."
+  },
+  {
+   "image": "/workspace/hackathons/arbiter-kabaad/screenshots/11-rates.png",
+   "vo": "Scrap rates vary by city, so every rate is editable, and Kabaadi checks its estimates against what you were paid."
+  },
+  {
+   "image": "/workspace/hackathons/arbiter-kabaad/screenshots/12-how-it-works.png",
+   "vo": "On two hundred and forty TrashNet test photos, choosing among all twenty four items, it picks the right bin seventy seven percent of the time, and eighty two after one correction per item type. The method and the limits are in the repository."
+  },
+  {
+   "image": "/workspace/hackathons/arbiter-kabaad/screenshots/14-mobile-cfl.png",
+   "vo": "It's built for phones and needs no account, no server and no API key, so any household can deploy it today."
+  },
+  {
+   "html": "/workspace/hackathons/arbiter-kabaad/video-work/end.html",
+   "vo": "Kabaadi. Sort it right, sell it smart."
+  }
+ ]
+}

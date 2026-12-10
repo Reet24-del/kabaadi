@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:18,128
+India's rules say every home must separate wet, dry and hazardous waste. Most homes still hand over one mixed bag, so it all goes to landfill. People don't know which bin things go in, and they have no reason to bother. Kabaadi fixes both.
+
+2
+00:00:18,628 --> 00:00:29,700
+Point your phone at any piece of waste, or try a sample. The AI, a CLIP image model, runs on the phone itself, so photos never leave it.
+
+3
+00:00:30,200 --> 00:00:41,632
+A plastic food box: dry recyclable, blue bin. Kabaadi says how to prepare it, what the kabadiwala pays per kilo, and one way to make less of it.
+
+4
+00:00:42,132 --> 00:00:48,428
+When it isn't sure, it doesn't guess. It shows its top three and asks.
+
+5
+00:00:48,928 --> 00:01:05,184
+I tap food scraps. Kabaadi stores that photo's embedding, never the photo, and the next time the same peel shows up, it's recognised straight away. One correction per item type lifts its accuracy by about eleven points.
+
+6
+00:01:05,684 --> 00:01:16,899
+A chips packet is multilayer plastic. It goes in dry waste, but it isn't recycled, so Kabaadi marks it as reject and suggests buying in bigger packs.
+
+7
+00:01:17,399 --> 00:01:26,192
+Batteries are hazardous: they start fires in garbage trucks. Tape the terminals and take them to a take-back point.
+
+8
+00:01:26,692 --> 00:01:35,100
+Twelve aluminium cans. Aluminium pays about ninety rupees a kilo, the best of any household scrap.
+
+9
+00:01:35,600 --> 00:01:45,783
+Everything sellable goes into the sell bag, grouped the way a kabadiwala weighs it, with estimated kilos and rupees, and a pickup list to copy or share.
+
+10
+00:01:46,283 --> 00:02:00,835
+After selling, I enter what I actually got. The impact page shows kilos kept out of landfill, rupees earned, hazardous items handled safely, and my biggest landfill items with a tip to cut each one.
+
+11
+00:02:01,335 --> 00:02:09,359
+Scrap rates vary by city, so every rate is editable, and Kabaadi checks its estimates against what you were paid.
+
+12
+00:02:09,859 --> 00:02:24,892
+On two hundred and forty TrashNet test photos, choosing among all twenty four items, it picks the right bin seventy seven percent of the time, and eighty two after one correction per item type. The method and the limits are in the repository.
+
+13
+00:02:25,392 --> 00:02:33,200
+It's built for phones and needs no account, no server and no API key, so any household can deploy it today.
+
+14
+00:02:33,700 --> 00:02:38,196
+Kabaadi. Sort it right, sell it smart.
