@@ -7,3 +7,5 @@ eval-data/*.zip
 demo/*-work
 demo/*.mp4
 SUBMISSION.md
+SUBMISSION-*.md
+genhacks/

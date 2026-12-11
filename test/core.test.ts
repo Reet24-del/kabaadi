@@ -60,3 +60,37 @@ describe("ledger", () => {
     expect(m.diverted).toBeCloseTo(0.3 + 0.1);
   });
 });
+
+import { HINDI, BINS_HI, BIN_ORDER, guide } from "../src/lib/items";
+import { readFileSync } from "node:fs";
+
+describe("Hindi names and bin guide", () => {
+  it("every item and bin has a Hindi name in Devanagari", () => {
+    for (const it of ITEMS) expect(HINDI[it.id], it.id).toMatch(/[\u0900-\u097F]/);
+    for (const b of Object.keys(BINS)) expect(BINS_HI[b as keyof typeof BINS_HI]).toMatch(/[\u0900-\u097F]/);
+    expect(Object.keys(HINDI).sort()).toEqual(ITEMS.map(i => i.id).sort());
+  });
+  it("the printable guide lists every item exactly once, in bin order", () => {
+    const g = guide();
+    expect(g.map(x => x.bin)).toEqual(BIN_ORDER);
+    const ids = g.flatMap(x => x.items.map(i => i.id));
+    expect(ids.length).toBe(ITEMS.length); expect(new Set(ids).size).toBe(ITEMS.length);
+    for (const x of g) for (const i of x.items) expect(i.bin).toBe(x.bin);
+  });
+  it("safety rules: hazardous, sanitary and e-waste items are never in a recyclable bin", () => {
+    for (const id of ["battery", "bulb", "medicine", "paint"]) expect(ITEMS.find(i => i.id === id)!.bin).toBe("hazardous");
+    for (const id of ["sanitary", "tissue"]) expect(ITEMS.find(i => i.id === id)!.bin).toBe("sanitary");
+    for (const it of ITEMS) if (it.bin !== "dry" && it.bin !== "ewaste") expect(it.rate, it.id).toBeUndefined();
+  });
+});
+
+describe("installable offline app", () => {
+  it("has a valid web manifest with icons and a service worker that caches the shell", () => {
+    const m = JSON.parse(readFileSync("public/manifest.webmanifest", "utf8"));
+    expect(m.display).toBe("standalone"); expect(m.start_url).toBe("./");
+    expect(m.icons.map((i: { sizes: string }) => i.sizes)).toEqual(["192x192", "512x512"]);
+    const sw = readFileSync("public/sw.js", "utf8");
+    for (const f of ["./index.html", "./manifest.webmanifest"]) expect(sw).toContain(f);
+    expect(readFileSync("index.html", "utf8")).toContain('rel="manifest"');
+  });
+});

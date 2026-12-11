@@ -69,3 +69,25 @@ export const ITEMS: Item[] = [
 ];
 
 export const itemById = (id: string) => ITEMS.find(i => i.id === id)!;
+
+/** Hindi names, so the app (and the printed bin guide) works for households who read Hindi first. */
+export const HINDI: Record<string, string> = {
+  food: "खाने का बचा हुआ, छिलके", garden: "फूल, पत्ते, नारियल का खोल", pet: "प्लास्टिक की बोतल (PET)",
+  hardplastic: "सख़्त प्लास्टिक का डिब्बा", milkpouch: "दूध की थैली", plasticbag: "पतली पॉलीथीन",
+  mlp: "चिप्स या बिस्कुट का रैपर", thermocol: "थर्माकोल", newspaper: "अख़बार", paper: "कागज़, कॉपी, किताबें",
+  cardboard: "गत्ते का डिब्बा", tetrapak: "जूस या दूध का डिब्बा (टेट्रा पैक)", glass: "काँच की बोतल या जार",
+  aluminium: "एल्युमिनियम कैन या फ़ॉइल ट्रे", steel: "लोहा या स्टील का कबाड़", clothes: "पुराने कपड़े",
+  sanitary: "सैनिटरी पैड या डायपर", tissue: "इस्तेमाल किया टिशू, मास्क, वाइप्स", battery: "बैटरी",
+  bulb: "CFL या ट्यूबलाइट", medicine: "एक्सपायरी दवाइयाँ", paint: "पेंट या केमिकल का डिब्बा",
+  ewaste: "चार्जर, तार या फ़ोन", ceramic: "टूटा चीनी-मिट्टी का बर्तन या शीशा",
+};
+export const BINS_HI: Record<Bin, string> = {
+  wet: "गीला कचरा (हरा डिब्बा)", dry: "सूखा, रीसायकल होने वाला (नीला डिब्बा)", reject: "सूखा, रीसायकल नहीं होता",
+  sanitary: "सैनिटरी कचरा (लपेटें, लाल निशान)", hazardous: "घरेलू ख़तरनाक कचरा (अलग रखें)", ewaste: "ई-कचरा (अधिकृत कलेक्टर)",
+};
+export const BIN_ORDER: Bin[] = ["wet", "dry", "reject", "sanitary", "hazardous", "ewaste"];
+
+/** Items grouped by bin, in the order a printed bin guide shows them. */
+export function guide(): { bin: Bin; items: Item[] }[] {
+  return BIN_ORDER.map(bin => ({ bin, items: ITEMS.filter(i => i.bin === bin) }));
+}
